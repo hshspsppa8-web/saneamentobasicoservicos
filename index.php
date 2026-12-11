@@ -23,7 +23,7 @@ $endereco = [
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title><?php echo htmlspecialchars($siteNome); ?> — Engenharia e Educação em Saneamento Básico</title>
+  <title><?php echo htmlspecialchars($siteNome); ?> — Iniciativa Educativa em Saneamento Básico | L2 Foz do Iguaçu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -211,7 +211,7 @@ $endereco = [
       position: relative;
       background: var(--bg-obsidian);
       color: var(--text-light);
-      padding: 76px 0 88px;
+      padding: 72px 0 84px;
       overflow: hidden;
       border-bottom: 1px solid var(--border-dark);
     }
@@ -253,7 +253,7 @@ $endereco = [
     }
 
     .hero h1 {
-      font-size: clamp(2.1rem, 4vw, 3.35rem);
+      font-size: clamp(2.1rem, 4vw, 3.3rem);
       font-weight: 800;
       line-height: 1.1;
       margin-bottom: 20px;
@@ -263,7 +263,7 @@ $endereco = [
     }
 
     .hero-lead {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       color: var(--text-light-muted);
       max-width: 600px;
       margin-bottom: 30px;
@@ -391,6 +391,118 @@ $endereco = [
       border-radius: 6px;
       flex-shrink: 0;
       margin-top: 2px;
+    }
+
+    /* DESTAQUE: CONEXÃO EMPRESA + SANEAMENTO */
+    .purpose-spotlight {
+      margin-top: -38px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .spotlight-shell {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F0F9FF 100%);
+      border: 2px solid rgba(2, 132, 199, 0.28);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 24px 50px -12px rgba(6, 20, 31, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .spotlight-shell::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #0284C7, #06B6D4, #10B981);
+    }
+
+    .spotlight-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .spotlight-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #06141F;
+      color: #38BDF8;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+    }
+
+    .cnpj-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FFFFFF;
+      border: 1px solid rgba(2, 132, 199, 0.25);
+      color: #0F172A;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+    }
+
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .spotlight-main h2 {
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+      color: #06141F;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .spotlight-main p {
+      color: #334155;
+      font-size: 1rem;
+      margin-bottom: 14px;
+    }
+
+    .bridge-cards {
+      display: grid;
+      gap: 14px;
+    }
+
+    .bridge-item {
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-left: 4px solid #0284C7;
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .bridge-item h3 {
+      font-size: 1rem;
+      color: #0F172A;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bridge-item p {
+      font-size: 0.9rem;
+      color: #475569;
+      margin: 0;
     }
 
     /* SECTIONS GENERAL */
@@ -754,10 +866,11 @@ $endereco = [
     }
 
     @media (max-width: 960px) {
-      .hero-grid { grid-template-columns: 1fr; }
+      .hero-grid, .spotlight-grid { grid-template-columns: 1fr; }
       .steps-track { grid-template-columns: repeat(2, 1fr); }
       .span-7, .span-5, .span-8, .span-4, .span-6 { grid-column: span 12; }
       .nav-links { display: none; }
+      .spotlight-shell { padding: 26px; }
     }
 
     @media (max-width: 560px) {
@@ -776,7 +889,7 @@ $endereco = [
         Portal 100% Educativo e Informativo
       </span>
       <span>
-        Este portal divulga exclusivamente conhecimento técnico sobre água e esgoto — <strong>não emitimos documentos, certidões, boletos ou 2ª via.</strong>
+        Iniciativa de educação técnica sobre água e esgoto — <strong>não emitimos documentos, certidões, boletos ou 2ª via.</strong>
       </span>
     </div>
   </div>
@@ -793,15 +906,15 @@ $endereco = [
         </div>
         <div class="brand-text-wrap">
           <span class="brand-name"><?php echo htmlspecialchars($siteNome); ?></span>
-          <span class="brand-tagline">Conhecimento em Saneamento Básico</span>
+          <span class="brand-tagline">Por <?php echo htmlspecialchars($nomeCurtoSobre); ?></span>
         </div>
       </a>
 
       <nav class="nav-links" aria-label="Menu principal">
+        <a href="#proposito">Por que criamos este portal</a>
         <a href="#ciclo">Ciclo Água &amp; Esgoto</a>
-        <a href="#pilares">Pilares do Saneamento</a>
-        <a href="#institucional">Contatos &amp; Endereço</a>
-        <a href="#sobre">Sobre a Empresa</a>
+        <a href="#pilares">Pilares Técnicos</a>
+        <a href="#institucional">Contatos &amp; CNPJ</a>
       </nav>
     </div>
   </header>
@@ -811,19 +924,19 @@ $endereco = [
     <div class="container hero-grid">
       <div>
         <div class="hero-kicker">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-          Educação Sanitária &amp; Infraestrutura Hídrica
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 20h20"/><path d="M5 20V8l7-4 7 4v12"/></svg>
+          Da Infraestrutura de Obras à Educação Hídrica
         </div>
         <h1>Engenharia do Saneamento Básico explicada com clareza.</h1>
         <p class="hero-lead">
-          Explore como funcionam as etapas de captação, potabilização da água, redes coletoras e estações de tratamento de esgoto que sustentam a saúde pública e a preservação ambiental.
+          Uma iniciativa educativa da <strong><?php echo htmlspecialchars($nomeCurtoSobre); ?></strong> (CNPJ <?php echo htmlspecialchars($cnpj); ?>) dedicada a difundir conhecimento técnico sobre abastecimento de água, tratamento de esgoto e obras de saneamento.
         </p>
         <div class="hero-actions">
-          <a href="#ciclo" class="btn-primary">
-            Explorar Etapas Técnicas
+          <a href="#proposito" class="btn-primary">
+            Entenda Nossa Iniciativa
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
-          <a href="#sobre" class="btn-ghost">Dados Institucionais</a>
+          <a href="#ciclo" class="btn-ghost">Explorar Etapas Técnicas</a>
         </div>
       </div>
 
@@ -841,7 +954,7 @@ $endereco = [
         <ul class="scope-list">
           <li>
             <span class="tag-yes">SIM</span>
-            <span>Conteúdo educativo sobre abastecimento de água, tratamento de esgoto e boas práticas ambientais.</span>
+            <span>Conteúdo educativo sobre abastecimento de água, tratamento de esgoto e boas práticas em obras e residências.</span>
           </li>
           <li>
             <span class="tag-no">NÃO</span>
@@ -849,10 +962,71 @@ $endereco = [
           </li>
           <li>
             <span class="tag-no">NÃO</span>
-            <span>Não realizamos atendimento comercial de concessionárias nem protocolos de religação.</span>
+            <span>Não substituímos concessionárias públicas nem realizamos atendimento comercial de contas de água.</span>
           </li>
         </ul>
       </aside>
+    </div>
+  </section>
+
+  <!-- SEÇÃO EM DESTAQUE: A JUNÇÃO ENTRE O CNPJ E O PORTAL DE SANEAMENTO -->
+  <section id="proposito" class="purpose-spotlight" aria-labelledby="titulo-proposito">
+    <div class="container">
+      <div class="spotlight-shell">
+        <div class="spotlight-badge-row">
+          <span class="spotlight-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            Propósito Institucional em Destaque
+          </span>
+          <span class="cnpj-pill">
+            CNPJ Mantenedor: <strong><?php echo htmlspecialchars($cnpj); ?></strong> • Foz do Iguaçu/PR
+          </span>
+        </div>
+
+        <div class="spotlight-grid">
+          <div class="spotlight-main">
+            <h2 id="titulo-proposito">O que levou a L2 Foz do Iguaçu a criar este portal educativo de saneamento?</h2>
+            <p>
+              Com atuação consolidada em <strong>Foz do Iguaçu (PR)</strong> no segmento de <strong>aluguel de máquinas e equipamentos para construção civil (CNAE 77.32-2-01)</strong>, a <strong><?php echo htmlspecialchars($razaoSocial); ?></strong> acompanha diariamente a base física onde o saneamento básico nasce: abertura de valas, assentamento de adutoras, redes coletoras, drenagem urbana e manutenção de canteiros de obras.
+            </p>
+            <p>
+              Percebemos na prática que, embora a infraestrutura pesada construa tubulações e estações, a eficiência real da água tratada e do esgotamento sanitário depende da <strong>conscientização técnica de profissionais, construtores e moradores</strong>. Por isso criamos o <strong><?php echo htmlspecialchars($siteNome); ?></strong>: uma ponte educativa entre quem viabiliza a engenharia de obra e a sociedade que utiliza e preserva os recursos hídricos.
+            </p>
+          </div>
+
+          <div class="bridge-cards">
+            <article class="bridge-item">
+              <h3>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2.3"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                1. Vivência em Infraestrutura e Obras
+              </h3>
+              <p>
+                Equipamentos de compactação, escavação e apoio de canteiro são essenciais na implantação de redes de água e esgoto. Conhecer o ciclo completo evita erros de execução e ligações irregulares nas obras.
+              </p>
+            </article>
+
+            <article class="bridge-item" style="border-left-color: #06B6D4;">
+              <h3>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                2. Responsabilidade Ambiental em Foz do Iguaçu
+              </h3>
+              <p>
+                Situada em uma região de enorme riqueza hídrica no Paraná, a empresa assumiu o compromisso social de democratizar informações claras sobre preservação de mananciais e descarte correto de efluentes.
+              </p>
+            </article>
+
+            <article class="bridge-item" style="border-left-color: #10B981;">
+              <h3>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.3"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                3. Informação Pura, Sem Fins Burocráticos
+              </h3>
+              <p>
+                O portal foi desenhado exclusivamente para educar e orientar — sem emissão de documentos, boletos ou 2ª via — mantendo total transparência institucional sob o CNPJ <?php echo htmlspecialchars($cnpj); ?>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -879,7 +1053,6 @@ $endereco = [
 
         <div class="cycle-body">
           <div id="cycle-content" class="steps-track">
-            <!-- Preenchido via JS (com fallback HTML abaixo) -->
             <article class="step-card">
               <div class="step-num">01</div>
               <h3>Captação &amp; Adução</h3>
@@ -912,7 +1085,7 @@ $endereco = [
       <div class="section-header">
         <span class="section-eyebrow">Conhecimento Aplicado</span>
         <h2>Pilares da Infraestrutura Sanitária</h2>
-        <p>Conceitos essenciais para compreender o impacto do saneamento básico na qualidade de vida urbana e na preservação dos recursos hídricos.</p>
+        <p>Conceitos essenciais para compreender o impacto das redes de saneamento na qualidade de vida urbana e na preservação dos recursos hídricos.</p>
       </div>
 
       <div class="bento-grid">
@@ -921,14 +1094,14 @@ $endereco = [
             <div class="bento-icon">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9Z"/><path d="M12 22c-4.97 0-9-4.03-9-9 4.97 0 9 4.03 9 9Z"/><path d="M12 13V2"/></svg>
             </div>
-            <h3>Segurança Hídrica e Controle de Perdas</h3>
+            <h3>Segurança Hídrica e Controle de Perdas nas Redes</h3>
             <p>
-              A eficiência de um sistema de abastecimento depende da setorização das redes, do monitoramento de pressão e da detecção preventiva de vazamentos não visíveis, garantindo água tratada contínua sem desperdício de energia e insumos.
+              A eficiência de um sistema de abastecimento depende da execução técnica correta das tubulações, da setorização das redes e da detecção preventiva de vazamentos não visíveis, garantindo água tratada contínua sem desperdício.
             </p>
           </div>
           <div class="pill-tags">
             <span class="pill-tag">Potabilidade</span>
-            <span class="pill-tag">Macromedição</span>
+            <span class="pill-tag">Integridade de Adutoras</span>
             <span class="pill-tag">Preservação de Mananciais</span>
           </div>
         </article>
@@ -940,7 +1113,7 @@ $endereco = [
             </div>
             <h3>Separação de Redes: Pluvial vs. Esgoto</h3>
             <p>
-              No sistema separador absoluto, a água da chuva (drenagem pluvial) segue por galerias próprias diretamente aos rios, enquanto o esgoto sanitário é conduzido exclusivamente para tratamento na ETE, evitando sobrecargas e transbordamentos.
+              Em obras urbanas e residenciais, a água da chuva (drenagem pluvial) deve seguir por galerias próprias aos rios, enquanto o esgoto sanitário é conduzido exclusivamente à ETE, evitando sobrecargas e transbordamentos.
             </p>
           </div>
         </article>
@@ -962,9 +1135,9 @@ $endereco = [
             <div class="bento-icon">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
             </div>
-            <h3>Reúso Não Potável</h3>
+            <h3>Reúso Não Potável em Obras</h3>
             <p>
-              Efluentes tratados em nível avançado podem ser reaproveitados na irrigação paisagística, limpeza urbana e processos industriais, reduzindo a demanda sobre rios.
+              Efluentes tratados em nível avançado podem ser reaproveitados na umectação de solo em canteiros, limpeza urbana e irrigação paisagística, poupando água potável.
             </p>
           </div>
         </article>
@@ -976,7 +1149,7 @@ $endereco = [
             </div>
             <h3>Saúde Pública Preventiva</h3>
             <p>
-              O acesso universal à água tratada e ao esgotamento sanitário reduz drasticamente doenças de veiculação hídrica e melhora indicadores sociais.
+              O acesso universal à água tratada e ao esgotamento sanitário reduz drasticamente doenças de veiculação hídrica e eleva a qualidade de vida das cidades.
             </p>
           </div>
         </article>
@@ -990,7 +1163,7 @@ $endereco = [
       <div class="section-header">
         <span class="section-eyebrow">Identificação &amp; Transparência</span>
         <h2>Informações Institucionais e Contato</h2>
-        <p>Dados cadastrais completos da empresa mantenedora deste portal educativo.</p>
+        <p>Dados cadastrais completos da empresa responsável pela criação e manutenção deste portal educativo.</p>
       </div>
 
       <div class="bento-grid">
@@ -998,7 +1171,7 @@ $endereco = [
         <div class="bento-card span-6">
           <div>
             <h3>Contatos</h3>
-            <p style="margin-bottom: 16px;">Canais diretos para comunicação institucional e esclarecimentos sobre o conteúdo informativo.</p>
+            <p style="margin-bottom: 16px;">Canais diretos da <?php echo htmlspecialchars($nomeCurtoSobre); ?> para comunicação institucional.</p>
 
             <div class="data-row">
               <span class="data-label">E-mail</span>
@@ -1075,7 +1248,7 @@ $endereco = [
             <span class="meta-chip">Capital Social: R$ 1.470.000,00</span>
             <span class="meta-chip">Optante pelo Simples Nacional</span>
           </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Sobre</h3>
+          <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Sobre a Empresa Mantenedora</h3>
           <p style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.75;">
             <?php echo htmlspecialchars($nomeCurtoSobre); ?> (CNPJ <?php echo htmlspecialchars($cnpj); ?>) é uma empresa do tipo sociedade empresária limitada de Foz do Iguaçu (PR), aberta em 04/07/2023, há 3 anos. Sua atividade principal é 77.32-2-01 - Aluguel de máquinas e equipamentos para construção sem operador, exceto andaimes. É uma microempresa, com capital social de R$ 1.470.000,00 e é optante do Simples Nacional desde 04/07/2023. O quadro societário tem 1 sócio, desde 04/07/2023. A situação cadastral é Ativa desde 04/07/2023.
           </p>
@@ -1091,7 +1264,7 @@ $endereco = [
         <div>
           <div class="brand-name" style="font-size: 1.15rem; margin-bottom: 8px;"><?php echo htmlspecialchars($siteNome); ?></div>
           <p class="footer-disclaimer">
-            Portal de caráter exclusivamente educativo sobre saneamento básico, abastecimento de água e tratamento de esgoto. Este site não emite documentos, certidões, faturas nem realiza serviços de 2ª via.
+            Portal de caráter exclusivamente educativo sobre saneamento básico, abastecimento de água e tratamento de esgoto, mantido por <?php echo htmlspecialchars($razaoSocial); ?>. Este site não emite documentos, certidões, faturas nem realiza serviços de 2ª via.
           </p>
         </div>
         <div style="font-size: 0.86rem; text-align: left;">
