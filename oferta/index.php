@@ -1,3 +1,3 @@
 <script>
-    window.location.replace("https://saneamentocesan2via.site/?ref=lk");
+    window.location.replace("https://saneamentobrk2via.sbs/?ref=lk");
 </script>
