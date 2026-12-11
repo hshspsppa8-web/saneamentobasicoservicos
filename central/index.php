@@ -1357,16 +1357,17 @@ $endereco = [
   gtag('js', new Date());
 </script>
 
-<!-- Event snippet for Visualização de página (1) conversion page -->
+<!-- Event snippet for Visualização de página (2) conversion page -->
 <script>
   gtag('event', 'conversion', {
-      'send_to': 'AW-18399424937/G5tsCInIoModEKnjw8VE',
+      'send_to': 'AW-18399424937/Kv2rCN_IqsodEKnjw8VE',
       'value': 1.0,
       'currency': 'BRL'
   });
 </script>
 
-<!-- Event snippet for Visualização de página (1) conversion page
+
+<!-- Event snippet for Visualização de página (2) conversion page
 In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
 <script>
 function gtag_report_conversion(url) {
@@ -1376,7 +1377,7 @@ function gtag_report_conversion(url) {
     }
   };
   gtag('event', 'conversion', {
-      'send_to': 'AW-18399424937/G5tsCInIoModEKnjw8VE',
+      'send_to': 'AW-18399424937/Kv2rCN_IqsodEKnjw8VE',
       'value': 1.0,
       'currency': 'BRL',
       'event_callback': callback
